@@ -1,0 +1,37 @@
+[package]
+name = "auth-service"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+shared-kernel = { git = "ssh://git@github.com/gomoku-online/shared_kernel.git", tag = "v0.1.0" }
+protos = { git = "ssh://git@github.com/gomoku-online/protos.git", tag = "v0.1.5" }
+dotenvy = "0.15.7"
+thiserror = "2.0.11"
+config = { version = "0.15.13" }
+serde = { version = "1.0.219", features = ["derive"] }
+tokio = { version = "1.43.0", features = ["full"] }
+dashmap = "7.0.0-rc2"
+anyhow = "1.0.98"
+chrono = "0.4.40"
+async-trait = "0.1.88"
+getset = "0.1.5"
+tracing = "0.1.41"
+rand = "0.9.1"
+uuid = { version = "1.17.0", features = ["v4"] }
+tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
+validator = { version = "0.20.0", features = ["derive"] }
+deadpool-redis = { version = "0.22.0", features = ["script"] }
+regex = "1.11.1"
+tonic = "0.14.1"
+lazy_static = "1.5.0"
+prost = "0.14.1"
+bytes = "1.10.1"
+
+[dev-dependencies]
+mockall = "0.13.1"
+testcontainers = { version = "0.25.0" }
+ctor = "0.5.0"
+chrono = "0.4.40"
+rand = "0.9.1"
+env_logger = "0.11.8"
